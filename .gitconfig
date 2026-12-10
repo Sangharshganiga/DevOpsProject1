@@ -1,0 +1,5 @@
+[user]
+	email = sangharshganiga@example.com
+	name = Sangharsh
+[credential]
+	helper = store
